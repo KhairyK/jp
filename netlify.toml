@@ -11,11 +11,6 @@
     X-Content-Type-Options = "nosniff"
     X-XSS-Protection = "1; mode=block"
     Referrer-Policy = "sstrict-origin-when-cross-origin
-    
-[[headers]]
-  for = "*.html"
-  [headers.values]
-    Cache-Control = "no-cache, no-store, must-revalidate"
 
 [[headers]]
   for = "/api/*"
