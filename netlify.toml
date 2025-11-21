@@ -13,6 +13,6 @@
     Referrer-Policy = "sstrict-origin-when-cross-origin
 
 [[headers]]
-  for = "/api/*"
+  for = "/jsp/*"
   [headers.values]
     Cache-Control = "public, max-age=120"
