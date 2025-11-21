@@ -1,0 +1,24 @@
+{
+  "posts": [
+    { "id": 1,  "title": "Hola Mundo", "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus en español." },
+    { "id": 2,  "title": "Día de Código", "content": "Suspendisse potenti. Curabitur vitae justo at lorem varius placerat." },
+    { "id": 3,  "title": "Pruebas Rápidas", "content": "Mauris feugiat nunc vel sapien ultricies, sed ultrices lorem dictum." },
+    { "id": 4,  "title": "Diseño Simple", "content": "Etiam nec lacus id mauris interdum malesuada. Donec vitae felis." },
+    { "id": 5,  "title": "Bug Encontrado", "content": "Integer sed ipsum sed magna viverra varius. Sed dictum convallis." },
+    { "id": 6,  "title": "API de Prueba", "content": "Aliquam erat volutpat. Nam porta dolor quis justo fermentum." },
+    { "id": 7,  "title": "Nuevo Proyecto", "content": "Vestibulum at risus a elit gravida lobortis. Cras tincidunt lorem." },
+    { "id": 8,  "title": "Energía del Café", "content": "Proin blandit quam et dolor lacinia, at cursus neque viverra." },
+    { "id": 9,  "title": "Actualización Git", "content": "Nunc sit amet enim ut velit bibendum rutrum. Sed posuere risus." },
+    { "id": 10, "title": "Servidor Estable", "content": "Phasellus a magna volutpat, accumsan orci sed, porta ligula." },
+    { "id": 11, "title": "Estilo CSS", "content": "Curabitur pulvinar sem eu nisl mollis, a tempor lorem tempor." },
+    { "id": 12, "title": "Optimización", "content": "Sed vitae sapien et turpis aliquet auctor. Aenean lorem tellus." },
+    { "id": 13, "title": "Prueba CDN", "content": "Donec commodo sem vel tortor suscipit, ut placerat lorem luctus." },
+    { "id": 14, "title": "Rendimiento", "content": "Integer fringilla justo non dictum volutpat. Vestibulum fermentum." },
+    { "id": 15, "title": "Publicación NPM", "content": "Lorem ipsum dolor sit amet, sed tincidunt nisi fermentum en español." },
+    { "id": 16, "title": "Seguridad SSL", "content": "Cras porttitor orci a justo semper, at consequat neque gravida." },
+    { "id": 17, "title": "Autenticación", "content": "Mauris ac orci non urna efficitur gravida. Nunc tempor leo a elit." },
+    { "id": 18, "title": "Plantillas ZSX", "content": "Suspendisse dapibus dolor non hendrerit convallis. Vivamus euismod." },
+    { "id": 19, "title": "Modelo de API", "content": "Quisque dignissim neque vel elit porttitor, id sodales lacus aliquet." },
+    { "id": 20, "title": "Componente Nuevo", "content": "Morbi ac risus id justo euismod ultrices. Etiam a lorem ac sem." }
+  ]
+    }
